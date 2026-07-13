@@ -1,0 +1,9 @@
+# Runtime de configuración e infraestructura — Python 3.13
+SQLAlchemy>=2.0.51,<2.1
+psycopg[binary]>=3.3.4,<3.4
+pydantic-settings>=2.14.2,<3
+python-dotenv>=1.2,<2
+PyJWT>=2.10,<3
+bcrypt>=5.0,<6
+loguru>=0.7,<1
+alembic>=1.16,<2
